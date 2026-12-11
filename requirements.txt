@@ -1,0 +1,15 @@
+yt-dlp
+openai
+openai-whisper
+torch         # or pip will pull correct torch on install; required by whisper
+opencv-python
+pillow
+imagehash
+streamlit
+numpy
+
+# New RAG and diagram filtering dependencies (Python 3.10 or 3.11 recommended)
+langchain-text-splitters
+sentence-transformers
+faiss-cpu
+scikit-image

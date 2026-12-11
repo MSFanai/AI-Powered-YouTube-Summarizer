@@ -1,0 +1,20 @@
+Offline regression tests (no live API calls)
+
+test_api_failure_falls_back (test_diagram_vision.VisionTests.test_api_failure_falls_back) ... Visual screening failed (RuntimeError); using local diagram filter.
+ok
+test_no_visuals (test_diagram_vision.VisionTests.test_no_visuals) ... ok
+test_semantic_rejection_and_replacement (test_diagram_vision.VisionTests.test_semantic_rejection_and_replacement) ... ok
+test_answer_review_corrects_draft (test_final.FinalTests.test_answer_review_corrects_draft) ... ok
+test_invalid_citation_abstains (test_final.FinalTests.test_invalid_citation_abstains) ... ok
+test_blank_transcript (test_upgrade.UpgradeTests.test_blank_transcript) ... ok
+test_python_syntax (test_upgrade.UpgradeTests.test_python_syntax) ... ok
+test_rag_retrieval_and_followup (test_upgrade.UpgradeTests.test_rag_retrieval_and_followup) ... ok
+test_video_extraction (test_upgrade.UpgradeTests.test_video_extraction) ... ok
+test_visual_filter (test_upgrade.UpgradeTests.test_visual_filter) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.292s
+
+OK
+
+Vision and RAG responses are mocked. Local synthetic image/video tests are real. Live YouTube, API and Streamlit behavior of this revision remain unverified.
